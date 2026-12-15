@@ -1,0 +1,8 @@
+{
+    "name": "${modName}",
+    "entry": "${modFile}",
+    "version": "${modVersion}",
+    "type": "native",
+    "platform": "server",
+    "description": "Restores stationary thrown tridents that penetrate closed trapdoors during chunk reload."
+}
